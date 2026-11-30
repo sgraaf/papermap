@@ -38,6 +38,5 @@ def _usgs_provider(
 TILE_PROVIDERS: list[TileProvider] = [
     _usgs_provider("usgs-ustopo", "USGS USTopo", "USGSTopo"),
     _usgs_provider("usgs-usimagery", "USGS USImagery", "USGSImageryOnly"),
-    _usgs_provider("usgs-usimagerytopo", "USGS USImageryTopo", "USGSImageryTopo"),
 ]
 """USGS tile providers."""
