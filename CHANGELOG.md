@@ -14,6 +14,10 @@ The **third number** is for emergencies when we need to start branches for older
 
 - Support for Python 3.15.
 
+### Removed
+
+- Removed the `usgs-usimagerytopo` tile provider, whose tile server no longer exists: USGS The National Map has retired the `USGSImageryTopo` service and its tiles return HTTP 404. Use `usgs-usimagery` or `usgs-ustopo` instead.
+
 ### Security
 
 - Raised the minimum version of Pillow to 13.0.0, which fixes a number of security vulnerabilities in its image decoders (including heap buffer overflows in its JPEG decoder) that could be triggered by a malicious or compromised tile server.
